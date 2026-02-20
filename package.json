@@ -1,15 +1,14 @@
 {
   "name": "wordanchor-static",
   "version": "1.0.0",
-  "dependencies": {},
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "node server.js",
-    "start": "node server.js"
+    "start": "node server.js",
+    "build": "echo 'No build needed'"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "WordAnchor static website",
-  "devDependencies": {}
+  "description": "WordAnchor static website"
 }
