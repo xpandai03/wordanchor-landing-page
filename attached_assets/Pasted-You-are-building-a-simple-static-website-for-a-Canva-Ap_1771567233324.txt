@@ -1,0 +1,249 @@
+You are building a simple static website for a Canva App submission.
+
+Follow the CLEAR framework.
+
+* * *
+
+# **C — Clarity**
+
+## **Role**
+
+You are creating a minimal, production-ready static website for a Canva Marketplace app named **WordAnchor**.
+
+## **Problem**
+
+We need publicly accessible URLs for:
+
+-   Homepage
+-   Privacy Policy
+-   Terms and Conditions
+-   Support page
+
+This is strictly for Canva Marketplace compliance.
+
+No backend. No database. No authentication. No analytics.
+
+## **Objective**
+
+Create a simple static site with:
+
+-   index.html
+-   privacy.html
+-   terms.html
+-   support.html
+-   styles.css
+
+It must:
+
+-   Load immediately in Replit preview
+-   Require no server
+-   Have working internal links
+-   Be mobile responsive
+-   Be clean and professional
+-   Contain accurate legal text
+* * *
+
+# **L — Logic**
+
+## **Step 1 — File Structure**
+
+Create these files:
+
+-   index.html
+-   privacy.html
+-   terms.html
+-   support.html
+-   styles.css
+
+No package.json.
+
+No server file.
+
+No node backend.
+
+Pure static HTML + CSS.
+
+* * *
+
+## **Step 2 — Homepage Content (index.html)**
+
+Title: WordAnchor
+
+Subtitle: Add visual supports directly inside Canva
+
+Short description:
+
+WordAnchor helps educators scaffold language learning by automatically adding curated emoji supports to recognized vocabulary words inside Canva presentations.
+
+Include navigation links at top and bottom:
+
+-   Home
+-   Privacy Policy
+-   Terms
+-   Support
+
+Button text:
+
+Available on Canva
+
+* * *
+
+## **Step 3 — Privacy Policy (privacy.html)**
+
+Title: Privacy Policy
+
+Sections:
+
+### **Information We Collect**
+
+WordAnchor does not collect personal information.
+
+### **Information We Store**
+
+WordAnchor does not store user content or design data.
+
+### **Information We Share**
+
+All processing occurs within Canva. No external data transmission occurs.
+
+### **Cookies and Tracking**
+
+WordAnchor does not use cookies or analytics.
+
+### **Contact**
+
+support@wordanchor.app
+
+Keep it simple and structured.
+
+* * *
+
+## **Step 4 — Terms (terms.html)**
+
+Title: Terms and Conditions
+
+Sections:
+
+### **Use of the App**
+
+The app is provided as-is.
+
+### **Intellectual Property**
+
+WordAnchor branding and implementation remain property of the developer.
+
+### **Limitation of Liability**
+
+The app is provided without warranty.
+
+### **Contact**
+
+support@wordanchor.app
+
+No premium references. No payment references.
+
+* * *
+
+## **Step 5 — Support (support.html)**
+
+Title: Support
+
+Email:
+
+support@wordanchor.app
+
+FAQ:
+
+Q: Does it use AI?
+
+A: No, it uses curated deterministic vocabulary mappings.
+
+Q: Does it store data?
+
+A: No.
+
+Q: How do I use it?
+
+A: Select text inside a Canva presentation and click Find Visuals.
+
+* * *
+
+## **Step 6 — Styling (styles.css)**
+
+Requirements:
+
+-   Light background
+-   Centered content
+-   Max-width container
+-   Clean sans-serif font
+-   Clear headings
+-   Simple navigation bar
+-   Responsive layout
+-   No external font libraries
+-   No scripts
+* * *
+
+# **E — Examples**
+
+Keep structure similar to standard legal pages:
+
+-   Large heading
+-   Clear section headers
+-   Plenty of whitespace
+-   Simple nav bar
+
+No marketing fluff.
+
+No hype.
+
+No emojis.
+
+Professional tone.
+
+* * *
+
+# **A — Adaptation**
+
+Ensure:
+
+-   Links between pages work
+-   No broken references
+-   No placeholder URLs
+-   No references to other apps
+-   No mention of payments
+-   No mention of premium licenses
+* * *
+
+# **R — Results**
+
+Acceptance criteria:
+
+-   Opening index.html loads immediately in preview
+-   Clicking privacy/terms/support works
+-   No console errors
+-   No backend required
+-   No database
+-   Clean, readable layout
+
+Deliver static files only.
+
+Proceed in PLAN mode first.
+
+* * *
+
+That’s it.
+
+No complexity.
+
+After it generates:
+
+Make sure:
+
+-   index.html is the root file
+-   Preview loads automatically
+
+Then click Publish.
+
+Then use the Replit HTTPS URL in Canva.
+
+* * *
