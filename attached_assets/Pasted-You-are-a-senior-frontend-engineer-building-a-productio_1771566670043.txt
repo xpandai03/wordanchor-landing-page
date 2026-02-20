@@ -1,0 +1,253 @@
+You are a senior frontend engineer building a production-ready legal and support website for a Canva Marketplace app.
+
+Follow the CLEAR framework strictly.
+
+This is not a demo site. It must pass Canva Marketplace review.
+
+* * *
+
+# **C — Clarity**
+
+## **Role**
+
+You are building a fully compliant legal and support website for a Canva App named **WordAnchor**.
+
+## **Problem**
+
+The Canva Marketplace requires publicly accessible URLs for:
+
+-   Company / Developer website
+-   Terms and Conditions
+-   Privacy Policy
+-   Support page
+
+These URLs must:
+
+-   Be publicly accessible (no login)
+-   Use HTTPS
+-   Not be social media links
+-   Clearly describe data practices
+-   Not contradict app behavior
+-   Look legitimate
+
+## **Objective**
+
+Build a clean, static, multi-page website that includes:
+
+1.  Homepage
+2.  Privacy Policy
+3.  Terms & Conditions
+4.  Support Page
+
+It must be:
+
+-   Static (no backend)
+-   No cookies
+-   No tracking
+-   No analytics
+-   No login
+-   Mobile responsive
+-   Professional
+-   Legally structured
+-   Clean navigation
+-   Easy to extend later
+* * *
+
+# **L — Logic**
+
+## **Step 1 — Site Structure**
+
+Create these files:
+
+-   index.html
+-   privacy.html
+-   terms.html
+-   support.html
+-   styles.css
+
+Navigation must exist on all pages:
+
+-   Home
+-   Privacy Policy
+-   Terms
+-   Support
+* * *
+
+## **Step 2 — Homepage Content**
+
+Title:
+
+WordAnchor
+
+Subtitle:
+
+Add visual supports directly inside Canva
+
+Short paragraph:
+
+WordAnchor helps educators scaffold language learning by automatically adding curated emoji supports to recognized vocabulary words inside Canva presentations. It is deterministic, predictable, and classroom-ready.
+
+Section: How It Works
+
+1.  Select text inside a Canva presentation.
+2.  Click “Find Visuals”.
+3.  Visual supports are applied instantly.
+
+Section: Data & Privacy
+
+WordAnchor does not collect or store personal data. All processing occurs inside Canva.
+
+Button:
+
+“Available on Canva”
+
+Footer:
+
+© WordAnchor
+
+Links to Privacy / Terms / Support
+
+* * *
+
+## **Step 3 — Privacy Policy Page (Detailed & Structured)**
+
+Model structure based on the screenshots provided (FontFrame style):
+
+### **Privacy Policy**
+
+Last updated: \[Insert today’s date\]
+
+### **1\. Information We Collect**
+
+WordAnchor does not collect personal information.
+
+### **2\. Information We Store**
+
+WordAnchor does not store user content or design data.
+
+### **3\. Information We Share**
+
+The content you modify using WordAnchor remains within Canva’s platform. WordAnchor does not transmit data to external servers.
+
+### **4\. Cookies and Tracking**
+
+WordAnchor does not use cookies, session tracking, analytics, or third-party tracking technologies.
+
+### **5\. Third-Party Services**
+
+WordAnchor operates entirely within Canva’s platform and does not integrate external APIs or payment processors in its current version.
+
+### **6\. Children’s Privacy**
+
+WordAnchor is intended for educator use within Canva. It does not knowingly collect information from children.
+
+### **7\. Changes to This Policy**
+
+We may update this Privacy Policy as the app evolves. Changes will be reflected on this page.
+
+### **8\. Contact**
+
+Email: support@wordanchor.app (placeholder)
+
+Make it structured with headings and spacing similar to the screenshot style.
+
+* * *
+
+## **Step 4 — Terms & Conditions Page (Structured)**
+
+Structure:
+
+### **Terms and Conditions**
+
+### **Introduction**
+
+These terms govern use of the WordAnchor Canva App.
+
+### **Use of the App**
+
+The app is provided as-is.
+
+You are responsible for content created using the app.
+
+### **Intellectual Property**
+
+All trademarks and branding associated with WordAnchor remain the property of the developer.
+
+### **Limitation of Liability**
+
+The app is provided without warranty. The developer is not liable for any indirect damages.
+
+### **Changes**
+
+Terms may be updated periodically.
+
+### **Contact**
+
+support@wordanchor.app
+
+Keep tone professional and legally structured like the example screenshots.
+
+* * *
+
+## **Step 5 — Support Page**
+
+### **Support**
+
+If you need help with WordAnchor:
+
+Email: support@wordanchor.app
+
+FAQ:
+
+Q: Does WordAnchor use AI?
+
+A: No. It uses curated, deterministic vocabulary mappings.
+
+Q: Does WordAnchor store my data?
+
+A: No.
+
+Q: Can I remove visual supports?
+
+A: Yes, simply edit the text in Canva.
+
+* * *
+
+# **E — Examples**
+
+Match the tone and structure of the example screenshots provided:
+
+-   Clean header
+-   Large bold section titles
+-   Minimal marketing language
+-   Clear Q&A structure
+-   No hype
+* * *
+
+# **A — Adaptation**
+
+If any content conflicts with:
+
+-   App functionality
+-   Data handling
+-   Marketplace policies
+
+Adjust language to remain accurate and conservative.
+
+* * *
+
+# **R — Results**
+
+Acceptance Criteria:
+
+-   4 working HTML pages
+-   Navigation links functional
+-   Responsive layout
+-   No console errors
+-   No external scripts
+-   Clean CSS
+-   No references to other apps
+-   No leftover placeholder branding
+-   All text accurate for WordAnchor
+
+Deliver final files ready for deployment on Replit static hosting.
